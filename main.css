@@ -1,0 +1,24 @@
+.main-container{
+    font-family: monospace;
+    max-width: 700;
+    margin: 0, auto;
+}
+
+.main-container h1 {
+    font-size: 80px;
+    margin: 24px 0;
+    color: darkblue;
+}
+
+.main-container p {
+    line-height: 2.0;
+}
+
+.reveal {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(
+        circle 280px at 50% 50%, transparent 10%, rgba(0,0,0, 0.98)
+    );
+    pointer-events: none;
+}
