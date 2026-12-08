@@ -10,3 +10,5 @@ document.addEventListener("mousemove", (e)=>{
         circle 280px at ${gradientCenterX}% ${gradientCenterY}%, transparent 10%, rgba(0,0,0, 0.98)
     )`;
 });
+
+
